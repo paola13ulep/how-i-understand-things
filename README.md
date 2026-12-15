@@ -1,5 +1,4 @@
 # how-i-understand-things
 
-A collection of things I learn and understand along the way.
+Notes from the bridge between knowing and doing.
 
-From engineering concepts to actual field experiences, this is where I keep my notes and learnings.

@@ -1,3 +1,4 @@
+# Synology NAS Storage Expansion & RAID 1 to RAID 5 Configuration
 
 This activity documents the installation of two 12TB hard disk drives (HDDs) into a Network Attached Storage (NAS) device and the reconfiguration of the storage array from RAID 1 to RAID 5.
 

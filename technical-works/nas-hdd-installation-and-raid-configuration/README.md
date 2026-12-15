@@ -1,14 +1,9 @@
 # Synology NAS Storage Expansion & RAID 1 to RAID 5 Migration
+
 This activity documents the installation of two 12TB hard disk drives (HDDs) into a Network Attached Storage (NAS) device and the reconfiguration of the storage array from RAID 1 to RAID 5.
 
-## Objectives
-- Install two 12TB hard drives.
-- Change RAID 1 to RAID 5.
-- Verify drive detection and storage status.
-- Document installation and configuration process.
-
-## Tasks Performed
-- Installation of two 12TB HDDs in Bays 3 and 4.
+## Summary of Work Performed
+- Mounted the two 12TB HDDs into drive trays and installed them into Bay 3 and Bay 4.
 ![Drive Installation](images/nas-2x12tb-hdd-installation.png)
 - RAID configuration from RAID 1 to RAID 5.
 ![DSM RAID configuration](images/dsm-raid-5-configuration-confirmation.png)
@@ -16,7 +11,7 @@ This activity documents the installation of two 12TB hard disk drives (HDDs) int
 - Documentation of the storage configuration process.
 
 ## Hardware
-- Device: Synology Network Attached Storage (NAS)
+- Device: Synology DiskStation DS920+ (4-Bay NAS)
 - Storage Drives: 2 × 12TB HDDs
 - Drive Bays: Bays 3 and 4
 - RAID Configuration: RAID 1 to RAID 5 

@@ -4,7 +4,7 @@
 - Unboxed the Dell PowerEdge R360 and connected power, LAN, and peripherals.
 - Configured a static IP address.
 - Retrieved the **Windows Server 2025 Standard** product key from the **Microsoft 365 Admin Portal** and activated the OS.
-- Installed **TeamViewer** and **AnyDesk**.
+- Installed **TeamViewer** and **AnyDesk**, as additional request.
 
 ### Skills Demonstrated
 - Physical unboxing, cabling, and initial bring-up of rack-mount server hardware (Dell PowerEdge R360).

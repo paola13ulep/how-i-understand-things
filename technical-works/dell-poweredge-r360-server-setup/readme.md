@@ -1,7 +1,5 @@
 # Dell PowerEdge R360 – Windows Server 2025 OS Activation
 
-This note shows how a new Dell server was unpacked, plugged in, unlocked with a Windows key, and made ready for remote help.
-
 ### Summary of Tasks
 - Unboxed the Dell PowerEdge R360 and connected power, LAN, and peripherals.
 - Configured a static IP address.
